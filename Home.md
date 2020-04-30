@@ -17,3 +17,8 @@
 * * Idioma y literalidad
 * * Iconos compuestos
 * * Nombramiento de alias
+
+* Publicación
+* * Gestión de íconos en Fontello
+* * Actualización y exportación
+* * Publicación NPM
