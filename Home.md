@@ -18,7 +18,7 @@
 * * Iconos compuestos
 * * Nombramiento de alias
 
-* Publicación
+2** Publicación
 * * Gestión de íconos en Fontello
 * * Actualización y exportación
 * * Publicación NPM
