@@ -23,5 +23,6 @@
 * * **Local:** [Clonar](https://github.com/fontello/fontello) y correr el [proyecto](http://fontello.com/)
 * * **Online:** Dirigirse a [Fontello](http://fontello.com/) e importar iconos
 * Actualización y exportación
-* * Si es la primera vez que se corre el proyecto, importar el archivo [andes-font.json](https://github.com/JSantarelli/andes-font-test/blob/master/andes-font.json)
+* * **Si es la primera vez que se corre el proyecto:** importar el archivo [andes-font.json](https://github.com/JSantarelli/andes-font-test/blob/master/andes-font.json)
+* * **Si ya tienes el proyecto:** agregar, modificar o eliminar iconos y reversionar el archivo de configuración andes-font.json
 * Publicación NPM
