@@ -18,7 +18,10 @@
 * * Iconos compuestos
 * * Nombramiento de alias
 
-**2. Publicación
+**2. Publicación**
 * Gestión de íconos en Fontello
+* * **Local:** [Clonar](https://github.com/fontello/fontello) y correr el proyecto
+* * **Online:** Dirigirse a [Fontello](http://fontello.com/) e importar iconos
 * Actualización y exportación
+* * Si es la primera vez que se corre el proyecto, importar el andes-font.json
 * Publicación NPM
