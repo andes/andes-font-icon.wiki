@@ -20,8 +20,8 @@
 
 **2. Publicación**
 * Gestión de íconos en Fontello
-* * **Local:** [Clonar](https://github.com/fontello/fontello) y correr el proyecto
+* * **Local:** [Clonar](https://github.com/fontello/fontello) y correr el [proyecto](http://fontello.com/)
 * * **Online:** Dirigirse a [Fontello](http://fontello.com/) e importar iconos
 * Actualización y exportación
-* * Si es la primera vez que se corre el proyecto, importar el andes-font.json
+* * Si es la primera vez que se corre el proyecto, importar el archivo [andes-font.json](https://github.com/JSantarelli/andes-font-test/blob/master/andes-font.json)
 * Publicación NPM
