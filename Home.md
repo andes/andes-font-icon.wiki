@@ -10,7 +10,7 @@
 * Exportación de iconos
 * * Tamaño del lienzo
 * * Formato y resolución
-* * Parámetros del seteo
+* * Parámetros del seteo: ver [guía de fontello](https://github.com/fontello/fontello/wiki/How-to-use-custom-images#importing-svg-images)
 
 * Criterio para nombrar iconos
 * * Uso de prefijos
