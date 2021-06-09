@@ -8,8 +8,8 @@
 * * Versión outline
 
 * Exportación de iconos
-* * Tamaño del lienzo
-* * Formato y resolución
+* * Tamaño del lienzo: 24x24 píxeles
+* * Formato y resolución: SVG 1.1
 * * Parámetros del seteo: ver [guía de fontello](https://github.com/fontello/fontello/wiki/How-to-use-custom-images#importing-svg-images)
 
 * Criterio para nombrar iconos
